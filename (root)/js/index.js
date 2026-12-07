@@ -190,3 +190,18 @@ $(function(){
   $('.navigation-close').hover(cursorhover,cursor);
 
 })
+
+$(function(){
+  $('#myForm').on('submit', function(event){
+    event.preventDefault();
+
+    var name = $('#name').val().trim();
+    var email = $('#email').val().trim();
+    var subject = $('#subject').val().trim();
+    var message = $('#body').val().trim();
+    var mailSubject = encodeURIComponent(subject || 'Portfolio contact');
+    var mailBody = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+
+    window.location.href = 'mailto:jarodsystem64@gmail.com?subject=' + mailSubject + '&body=' + mailBody;
+  });
+});

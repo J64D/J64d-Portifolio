@@ -17,6 +17,12 @@ A implementação deste repositório utiliza HTML, CSS e JavaScript. Consulte os
 
 Como o projeto é um site estático, abra `index.html` no navegador ou utilize uma extensão/servidor local para visualizar as alterações durante o desenvolvimento.
 
+## Publicar na Vercel
+
+O `vercel.json` configura o projeto como site estático e aponta a saída para `(root)`, onde estão o HTML, CSS, JavaScript e as imagens. Importe o repositório na Vercel usando `Other` como framework; não é necessário comando de build nem instalar dependências.
+
+O formulário de contato abre o aplicativo de e-mail padrão com os dados preenchidos. Ele não envia mensagens por um serviço no servidor.
+
 ## Classificação
 
 **Portfólio:** site pessoal para apresentação profissional. Projetos de estudo e experimentos devem ser identificados individualmente para deixar claro seu escopo e estágio.

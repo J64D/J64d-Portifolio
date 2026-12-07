@@ -1,618 +1,486 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jarod Personal Portfolio Website" />
-	<meta name="keywords" content=" business card, creative, responsive portfolio, vcard" />
-	<meta name="author" content="J64d" />
-    <title>Jarod Silva -Portifolio</title>
-  <!--favicon-img--> 
-   <link rel="icon" type="image/png" href="images/ssfavicon.png">
-   <!--favicon-img-->
-   <!--main css file should not be removed -->
-    <link rel="stylesheet" href="css/index.css">
-    <!--main css file-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.2.6/gsap.min.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>J64D | Jarod da Silva Pereira - Desenvolvedor de Software Pleno & Game Dev</title>
+  <meta name="description" content="Desenvolvedor de Software Pleno | C# .NET, Node.js, React, Vue, Unity • 5 anos de experiência • Fundador da Scarlet Studio • Apps na Google Play e jogos na Itch.io" />
+  <meta name="keywords" content="desenvolvedor, software, pleno, portfolio, c#, dotnet, nodejs, react, vue, unity, kotlin, python" />
+  <meta name="author" content="Jarod da Silva Pereira" />
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="J64D | Jarod da Silva Pereira - Dev Pleno & Game Dev" />
+  <meta property="og:description" content="Desenvolvedor de Software Pleno • 5 anos • C# .NET, React, Vue, Unity • Fundador da Scarlet Studio" />
+  <meta property="og:type" content="website" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script type="module" crossorigin src="/assets/index-doedmjge.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-bkteot4b.css">
 </head>
-<body>
-    <!--contains all the div-->
-    <div id="all">
-    <!--mouse  follower-->
-        <div class="cursor"></div>
-    <!--mouse  follower-->
-    <!--loader-->
-        <div id="loader">
-            <span class="color">Jarod</span>Silva
-        </div>
-    <!--loader-end-->
-    <!--link-screen-->
-        <div id="breaker">
-        </div>
-        <div id="breaker-two">
-        </div>
-    <!--link-screen-->
-        <!--Main-Section-->
-        <!--Navigator-fullscreen-->
-        <div id="navigation-content">
-            <div class="logo">
-                <img src="images/SLogo.png" alt="logo">
-            </div>
-            <div class="navigation-close">
-                <span class="close-first"></span>
-                <span class="close-second"></span>
-            </div>
-            <div class="navigation-links">
-                <a href="#" data-text="HOME" id="home-link" >HOME</a>
-                <a href="#" data-text="ABOUT" id="about-link" >ABOUT</a>
-                <a href="#" data-text="BLOG" id="blog-link" >BLOG</a>
-                <a href="#" data-text="PORTFOLIO" id="portfolio-link" >PORTFOLIO</a>
-                <a href="#" data-text="CONTACT" id="contact-link" >CONTACT</a>
-            </div>
-        </div>
-        <!--Navigator-Fullscreen END-->
-          <!--Home Page-->
-        <!--Menubar-->
-        <div id="navigation-bar">
-            <img src="images/SLogo.png" alt="logo">
-            <div class="menubar">
-                <span class="first-span"></span>
-                <span class="second-span"></span>
-                <span class="third-span"></span>
-            </div>
-        </div>
-        <!--Menubar End-->
-          <!--Header-->
-        <div id="header">
-            <div id="particles"></div>
-              <!--Social Media Links-->
-            <div class="social-media-links">
-               <a href="https://www.instagram.com/j64d_work/"><img src="images/instagram logo.png" class="social-media" alt="instagram-logo"></a><!--Your instagram homepage link inser in place of "#"-->
-                <a href="https://www.facebook.com/Jarod64"><img src="images/facebook logo.png" class="social-media" alt="facebook-logo"></a>
-                <a href="https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/"><img src="images/linkedin logo.png" class="social-media" alt="linkedin-logo"></a>
-                <a href="https://twitter.com/J64d_Dev"><img src="images/twitter.png" class="social-media" alt="twitter-logo"></a>
+<body class="bg-dark-950 text-white font-sans antialiased">
 
-            </div>
-            <!--Social Media Links end-->
-            <div class="header-content">
-                <div class="header-content-box">
-                <div class="firstline"><span class="color">Jarod </span>Silva</div>
-                <div class="secondline">
-                I'm a
-            <span class="txt-rotate color" data-period="1200"data-rotate='[ "Web Designer.", " Developer.", " Streamer." ]'></span>
-            <span class="slash">|</span>
+  <!-- ====== LOADING SCREEN ====== -->
+  <div id="loadingScreen" class="fixed inset-0 z-[100] bg-dark-950 flex flex-col items-center justify-center">
+    <div class="text-center">
+      <div class="text-5xl sm:text-6xl md:text-7xl font-bold font-display text-white mb-6">
+        <span class="text-primary-500">J</span>64D
+      </div>
+      <div class="text-lg sm:text-xl md:text-2xl text-gray-400 font-light typing-container">
+        <span id="typingText"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <div class="mt-10 flex justify-center">
+        <div class="loading-bar">
+          <div class="loading-bar-fill"></div>
         </div>
-                    <div class="contact">
-                <a href="Mailto:#"><img src="images/mail.png" alt="email-pic" class="contactpic"></a><!--Your email Id write in place of "#"-->
-                <a href="Tel:#"><img src="images/call.png" alt="phone-pic" class="contactpic"></a><!--Your telephone number Id write in place of "#"-->
-                    </div>    
-            </div>
-            </div>
-            <!--header image-->
-            <div class="header-image">
-            <img src="images/5.png" alt="logo">
-            </div>
-            <!--header image end-->
-        </div>
-           <!--Header End-->
-        <!--HomePage End-->
-        <!--Main-Section End-->
-        <!--about-->
-        <div id="about">
-            <div class="color-changer">
-            <div class="color-panel">
-                <img src="images/gear.png" alt="">
-            </div>
-            <div class="color-selector">
-                <div class="heading">Custom Colors</div>
-                <div class="colors">
-                    <ul >
-                    <li>
-                        <a href="#0" class="color-red " title="color-red"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-purple" title="color-purple"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-malt" title="color-malt"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-green" title="color-green"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-blue" title="color-blue"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-orange" title="color-orange"></a>
-                    </li>
-                    </ul>
-                </div>
-            </div>
-            </div>
-            <!--about content-->
-            <div id="about-content">
-                <div class="about-header">
-                    About <span class="color">Me</span>
-                    <span class ="header-caption">Get to Know <span class="color"> me.</span></span>
-                </div>
-                <div class="about-main">
-            <div class="about-first-paragraph wow">
-            <!--about description-->
-               <span class="about-first-line">
-                    I'm creative 
-                    <span class="color">web developer</span>
-                    based in Caucaia, CE, Brazil."</span>
-                     <br>
-               <span class="about-second-line"> With 3 years of experience as a professional Web developer, I have acquired the skills and knowledge necessary to make your project a success. I enjoy every step while working.</span>
-               <div class="cv">
-                <a href="#"><button>Download <span class="colors">CV</span></button></a>
-            </div>
-            </div>
-            <!--about picture-->
-            <div class="about-img">
-                <img src="images/4.png" alt="Your Image">
-            </div>
-            </div>
-    
-            </div>
-            <!--services start-->
-            <div id="services">
-                <div class="color-changer">
-                    <div class="color-panel">
-                        <img src="images/gear.png" alt="">
-                    </div>
-                    <div class="color-selector">
-                        <div class="heading">Custom Colors</div>
-                        <div class="colors">
-                            <ul >
-                            <li>
-                                <a href="#0" class="color-red " title="color-red"></a>
-                            </li>
-                            <li>
-                                <a href="#0" class="color-purple" title="color-purple"></a>
-                            </li>
-                            <li>
-                                <a href="#0" class="color-malt" title="color-malt"></a>
-                            </li>
-                            <li>
-                                <a href="#0" class="color-green" title="color-green"></a>
-                            </li>
-                            <li>
-                                <a href="#0" class="color-blue" title="color-blue"></a>
-                            </li>
-                            <li>
-                                <a href="#0" class="color-orange" title="color-orange"></a>
-                            </li>
-                            </ul>
-                        </div>
-                    </div>
-                    </div>
-            <!--services header-->
-                    <div class="services-heading wow">
-                        <span class="color">My</span> Services
-                    </div>
-            <!--services header end-->
-            <!--services content-->
-                    <div class="services-content">
-                           <div class="service-one service wow">
-                               <div class="service-img">
-                               <img src="images/coding.png" alt="service-one">
-                               </div>
-                               <div class="service-description">
-                                <h2>Web Designing</h2>
-                                <p>Expert em construir sites e landing pages dinâmicos e interativos, unindo estética e funcionalidade para experiências online memoráveis.</p>
-                               </div>
-                           </div>
-                           <div class="service-two service wow">
-                               <div class="service-img">
-                               <img src="images/instagram.png" alt="service-two">
-                               </div>
-                               <div class="service-description">
-                                <h2>Social Media</h2>
-                                <p> Ajudo empresas e indivíduos a construir uma forte presença online. Desenvolvo estratégias de mídia social personalizadas, criando conteúdo envolvente para aumentar o engajamento e visibilidade da marca.</p>
-                               </div>
-                           </div>
-                           <div class="service-three service wow">
-                            <div class="service-img">
-                               <img src="images/games.png" alt="service-three">
-                            </div>
-                            <div class="service-description">
-                                <h2>Game Developer</h2>
-                                <p>Desenvolvedor de Jogos especializado em experiências interativas, combinando programação avançada, gráficos de alta qualidade e UI/UX intuitiva para criar jogos inovadores e emocionantes.</p>
-                            </div>
-                        </div>
-                    </div>
-            </div>
-            <!--services content end-->
-            <!--services end-->
-            <div id="skills">
-                <div class="skills-header">
-                     My <span class="color"> Skills</span>
-                </div>
-                <div class="skills-content " style="text-align: center;">
-                    <div class="skill-html skill">
-                        <div class="skill-text">
-                    <div class="html">
-                        HTML/CSS/JAVASCRIPT
-                    </div>
-                        </div>
-                    <div class="html-prog wow prog">
-                 <div class="html-progress wow">95%</div>
-                    </div>
-                    </div>
-                    <div class="skill-html skill">
-                        <div class="skill-text">
-                    <div class="html">
-                   Python
-                    </div>
-                        </div>
-                    <div class="html-prog wow prog">
-                 <div class="Python-progress wow">90%</div>
-                    </div>
-                    </div>
-                    <div class="skill-html skill">
-                        <div class="skill-text">
-                    <div class="html">
-                        Adobe Ps
-                    </div>
-                        </div>
-                    <div class="html-prog wow prog">
-                 <div class="adobe-progress wow">83%</div>
-                    </div>
-                    </div>
-                    <div class="skill-html skill">
-                        <div class="skill-text">
-                    <div class="html">
-                        PHP
-                    </div>
-                        </div>
-                    <div class="html-prog wow prog">
-                 <div class="php-progress wow">87%</div>
-                    </div>
-                    </div>
-                    <div class="skill-html skill">
-                        <div class="skill-text">
-                    <div class="html">
-                      Django
-                    </div>
-                        </div>
-                    <div class="html-prog wow prog">
-                 <div class="Django-progress wow">94%</div>
-                    </div>
-                    </div>
-                    <div class="skill-html skill">
-                        <div class="skill-text">
-                    <div class="html">
-                        Figma (UI/UX)
-                    </div>
-                        </div>
-                    <div class="html-prog wow prog">
-                 <div class="Figma-progress wow">84%</div>
-                    </div>
-                    </div>
-                </div>
-            </div>
-    <!--copyright-section You Can Remove After Downloading-->
-            <div class="footer">
-             <div class="footer-text">
-                 <img src="./images/copyright.png" alt="copyright-img" class="images" height="14px"> J64D
-             </div>
-            </div>
-    <!--copyright-section-->
-        </div>
-        <!--about end-->
-        <!--portfolio-->
-        <div id="portfolio">
-            <div class="color-changer">
-                <div class="color-panel">
-                    <img src="images/gear.png" alt="">
-                </div>
-                <div class="color-selector">
-                    <div class="heading">Custom Colors</div>
-                    <div class="colors">
-                        <ul >
-                        <li>
-                            <a href="#0" class="color-red " title="color-red"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-purple" title="color-purple"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-malt" title="color-malt"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-green" title="color-green"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-blue" title="color-blue"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-orange" title="color-orange"></a>
-                        </li>
-                        </ul>
-                    </div>
-                </div>
-                </div>
-            <div class="portfolio-header"> <span class="color"> My </span> Portfolio
-            <span class ="header-caption"> Some Of My <span class="color"> Works</span></span></div>
-             <div id="portfolio-content">
-                 <div class="portfolio portfolio-first">
-                     <div class="portfolio-image">
-                        <img src="images/portfolio-first.jpg" alt="portfolio-first">
-                     </div>
-                     <div class="portfolio-text">
-                         <h2>App Idea</h2>
-                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad ut optio repellat cupiditate 
-                             expedita eius dignissimos. Id cumque placeat minima ad laudantium suscipit voluptatem ducimus</p>
-                         <div class="button"><a href="#"><button><span class="index"> View Project<i class="gg-arrow-right"></i></span></button></a></div>
-                     </div>
-                 </div>
-                 <div class="portfolio portfolio-second">
-                    <div class="portfolio-image">
-                        <img src="images/portfolio-second.jpg" alt="portfolio-second">
-                    </div>
-                    <div class="portfolio-text">
-                        <h2>Web Designing</h2>
-                        <p>Dynamic Clock </p>
-                        <div class="button"><a href="https://dynamic-clock-j64d.vercel.app"><button><span class="index"> View Project<i class="gg-arrow-right"></i></span></button></a></div>
-                    </div>
-                </div>
-             
-                <div class="portfolio portfolio-third">
-                    <div class="portfolio-image">
-                        <img src="images/portfolio-third.jpg" alt="portfolio-third">
-                    </div>
-                    <div class="portfolio-text">
-                        <h2>UI Designing</h2>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad ut optio repellat cupiditate expedita eius dignissimos
-                            .. Id cumque placeat minima ad laudantium suscipit voluptatem ducimus</p>
-                        <div class="button"><a href="#"><button><span class="index"> View Project<i class="gg-arrow-right"></i></span></button></a></div>
-                    </div>
-                </div>
-                <div class="portfolio portfolio-fourth">
-                    <div class=" portfolio-image">
-                        <img src="images/portfolio-fourth.jpg" alt="portfolio-fourth">
-                    </div>
-                    <div class="portfolio-text">
-                        <h2>Wow Graphics</h2>
-                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ad ut optio repellat cupiditate
-                             expedita eius dignissimos. Id cumque placeat minima ad laudantium suscipit voluptatem ducimus</p>
-                        <div class="button"><a href="#"><button><span class="index"> View Project<i class="gg-arrow-right"></i></span></button></a></div>
-                    </div>
-                </div>
-                 </div>
-                    <!--copyright-section You Can Remove After Downloading-->
-            <div class="footer">
-                <div class="footer-text">
-                    <img src="./images/copyright.png" alt="copyright-img" class="images" height="14px"> J64D
-                </div>
-               </div>
-       <!--copyright-section-->
-             </div>
-        <!--portfolio end-->
-        <!--blog-->
-        <div id="blog">
-            <div class="color-changer">
-                <div class="color-panel">
-                    <img src="images/gear.png" alt="">
-                </div>
-                <div class="color-selector">
-                    <div class="heading">Custom Colors</div>
-                    <div class="colors">
-                        <ul >
-                        <li>
-                            <a href="#0" class="color-red " title="color-red"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-purple" title="color-purple"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-malt" title="color-malt"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-green" title="color-green"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-blue" title="color-blue"></a>
-                        </li>
-                        <li>
-                            <a href="#0" class="color-orange" title="color-orange"></a>
-                        </li>
-                        </ul>
-                    </div>
-                </div>
-                </div>
-        <div class="blog-header"> My life</span>
-            <span class ="header-caption"> My Latest <span class="color"> blog posts.</span></span></div>
-            <div class="blog-content">
-                 <div class="blogs">
-                     <a href="#">
-                     <div class="img">
-                        <img src="images/post-one.jpg" alt="blog-one">
-                        <div class="blog-date">8 May,20</div>
-                     </div>
-                     <div class="blog-text">
-                         <h3>Andando por Fortaleza/CE</h3>
-                         <p>Uma das coisas que amo fazer é sair em família</p>
-                     </div></a>
-                 </div>      
-                 <div class="blogs">
-                    <a href="#">
-                    <div class="img">
-                        <img src="images/post-two.jpg" alt="blog-two">
-                        <div class="blog-date">16 Jan,20</div>
-                    </div>
-                    <div class="blog-text">
-                        <h3>Streamming</h3>
-                        <p>Faço lives de Programação de Sexta a Domingo nos meus dias livres</p>
-                    </div></a>
-                </div>      
-                <div class="blogs">
-                    <a href="#">
-                    <div class="img">
-                        <img src="images/post-three.jpg" alt="blog-three">
-                        <div class="blog-date">30 Nov,19</div>
-                    </div>
-                   <div class="blog-text">
-                        <h3>Café é vida</h3>
-                        <p>Sou amante de café,gosto de saborear mesmo sem estar trabalhando, me ajuda bastante a ter foco no meu trabalho e mais energia</p>
-                    </div></a>
-                </div>
-                <div class="blogs">
-                    <a href="#">
-                    <div class="img">
-                        <img src="images/post-four.jpg" alt="blog-four">
-                        <div class="blog-date">6 Jul,19</div>
-                    </div>
-                    <div class="blog-text">
-                        <h3>Web Development</h3>
-                        <p>desenvolvo websites responsivos e dinâmicos para clientes de todos os nichos e tambem trabalho com back-end </p>
-                    </div></a>
-                </div>  
-                <div class="blogs">
-                    <a href="#">
-                    <div class="img">
-                        <img src="images/post-five.jpg" alt="blog-five">
-                        <div class="blog-date">1 Jun,19</div>
-                    </div>
-                    <div class="blog-text">
-                        <h3>Work From Home</h3>
-                        <p>Uma das coisas que mais amo é trabalhar hibrido ou em casa, que me da a chance de ter momentos simples mas importantes com minha família</p>
-                    </div></a>
-                </div>  
-                <div class="blogs">
-                    <a href="#">
-                    <div class="img">
-                        <img src="images/post-six.jpg" alt="blog-six">
-                        <div class="blog-date">28 Feb,20</div>
-                    </div>
-                    <div class="blog-text">
-                        <h3>Business Trip</h3>
-                        <p> sou tech leader de um projeto de desenvolvimento de jogos com meus amigos nas horas vagas, mas ao longo da minha carreira na tecnologia aprendi muito sobre gestão e desenvolvimento agil e muitas outras coisas que me fazem ser um profissional melhor</p>
-                    </div></a>
-                </div>        
-            </div>
-               <!--copyright-section You Can Remove After Downloading-->
-               <div class="footer">
-                <div class="footer-text">
-                    <img src="./images/copyright.png" alt="copyright-img" class="images" height="14px"> J64d
-                </div>
-               </div>
-       <!--copyright-section-->
-        </div>
-        <!--blog end-->
-        <!--contact-->
-     <div id="contact">
-        <div class="color-changer">
-            <div class="color-panel">
-                <img src="images/gear.png" alt="">
-            </div>
-            <div class="color-selector">
-                <div class="heading">Custom Colors</div>
-                <div class="colors">
-                    <ul >
-                    <li>
-                        <a href="#0" class="color-red " title="color-red"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-purple" title="color-purple"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-malt" title="color-malt"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-green" title="color-green"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-blue" title="color-blue"></a>
-                    </li>
-                    <li>
-                        <a href="#0" class="color-orange" title="color-orange"></a>
-                    </li>
-                    </ul>
-                </div>
-            </div>
-            </div>
-         <div class="contact-header">Contact <span class="color"> Me</span>
-        <div class="contact-header-caption"> <span class="color"> Get</span> In Touch.</div></div>
-        <div class="contact-content">
-            <!--Contact form-->
-             <div class="contact-form">
-                 <div class="form-header">
-                     Message Me
-                 </div>
-                 <form id="myForm" action="#">
-                    <div class="input-line">
-                        <input  id="name" type="text" placeholder="Name" class="input-name">
-                        <input id="email" type="email" placeholder="Email"  class="input-name">
-                    </div>
-                    <input type="text" id="subject" placeholder="subject" class="input-subject">
-                    <textarea id ="body" class="input-textarea" placeholder="message"></textarea>
-                    <button type="button" id ="submit" value="send">Submit</button>
-                 </form>
-               
-             </div>
-            <!--Contact form-->
-            <!--Contact information-->
-             <div class="contact-info">
-                <div class="contact-info-header">
-                    Contact Info
-                </div>
-                <div class="contact-info-content">
-                <div class="contect-info-content-line">
-                    <img src="./images/icon-name.png" class="icon" alt="name-icon">
-                    <div class="contact-info-icon-text">
-                        <h6>Name</h6>
-                        <p>Jarod Silva</p>
-                  </div>
-                </div>
-                <div class="contect-info-content-line">
-                  <img src="./images/icon-location.png" class="icon" alt="location-icon">
-                  <div class="contact-info-icon-text">
-                      <h6>Location</h6>
-                      <p>Caucaia/CE, BR</p>
-                </div>
-              </div>
-              <div class="contect-info-content-line">
-                  <img src="./images/icon-phone.png" class="icon" alt="phone-icon">
-                  <div class="contact-info-icon-text">
-                      <h6>Call</h6>
-                      <p>+55(85)992427642</p>
-                </div>
-              </div>
-              
-              <div class="contect-info-content-line">
-                  <img src="./images/icon-email.png" class="icon" alt="email-icon">
-                  <div class="contact-info-icon-text">
-                      <h6>Email</h6>
-                      <p>Jarodsystem64@gmail.com</p>
-                </div>
-              </div>
-                </div>
-            <!--Contact information end-->
-           </div>
-        </div>
-                    <!--copyright-section You Can Remove After Downloading-->
-                    <div class="footer">
-                        <div class="footer-text">
-                            <img src="./images/copyright.png" alt="copyright-img" class="images" height="14px"> J64D
-                        </div>
-                       </div>
-               <!--copyright-section-->
-     </div>
-        <!--contact end-->
+      </div>
     </div>
-    <!--all the divisions-->
-    <script src="js/jquery.min.js"></script>
-    <script src="js/particles.js"></script>
-    <script src="js/particles.min.js"></script>
-    <script src="js/index.js"></script>
-    <!--particles script-->
-    <script>
-  particlesJS("particles", {"particles":{"number":{"value":40,"density":{"enable":true,"value_area":800}},"color":{"value":"#ffffff"},"shape":{"type":"circle","stroke":{"width":0,"color":"#000000"},"polygon":{"nb_sides":5},"image":{"src":"img/github.svg","width":100,"height":100}},"opacity":{"value":0.5,"random":false,"anim":{"enable":false,"speed":1,"opacity_min":0.1,"sync":false}},"size":{"value":3,"random":true,"anim":{"enable":false,"speed":40,"size_min":0.1,"sync":false}},"line_linked":{"enable":true,"distance":150,"color":"#ffffff","opacity":0.4,"width":1},"move":{"enable":true,"speed":6,"direction":"none","random":false,"straight":false,"out_mode":"out","bounce":false,"attract":{"enable":false,"rotateX":600,"rotateY":1200}}},"interactivity":{"detect_on":"canvas","events":{"onhover":{"enable":true,"mode":"repulse"},"onclick":{"enable":true,"mode":"push"},"resize":true},"modes":{"grab":{"distance":400,"line_linked":{"opacity":1}},"bubble":{"distance":400,"size":40,"duration":2,"opacity":8,"speed":3},"repulse":{"distance":200,"duration":0.4},"push":{"particles_nb":4},"remove":{"particles_nb":2}}},"retina_detect":true});
-    </script>
+  </div>
 
+  <!-- ====== MAIN CONTENT (hidden during loading) ====== -->
+  <div id="mainContent">
+  
+  <!-- ====== NAVBAR ====== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-16 md:min-h-20 py-2 md:py-3">
+        <!-- Logo -->
+        <a href="#home" class="text-xl md:text-2xl font-bold font-display text-white hover:text-primary-500 transition-colors duration-300">
+          <span class="text-primary-500">J</span>64D
+        </a>
+
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center gap-3 lg:gap-5">
+          <div class="flex items-center gap-1">
+            <a href="#about" class="nav-link px-3 lg:px-4 py-2 text-xs lg:text-sm font-medium" style="color:var(--text-tertiary);transition:color 0.3s">Sobre</a>
+            <a href="#skills" class="nav-link px-3 lg:px-4 py-2 text-xs lg:text-sm font-medium" style="color:var(--text-tertiary);transition:color 0.3s">Skills</a>
+            <a href="#projects" class="nav-link px-3 lg:px-4 py-2 text-xs lg:text-sm font-medium" style="color:var(--text-tertiary);transition:color 0.3s">Projetos</a>
+            <a href="#social" class="nav-link px-3 lg:px-4 py-2 text-xs lg:text-sm font-medium" style="color:var(--text-tertiary);transition:color 0.3s">Conteúdo</a>
+            <a href="#contact" class="nav-link px-3 lg:px-4 py-2 text-xs lg:text-sm font-medium" style="color:var(--text-tertiary);transition:color 0.3s">Contato</a>
+          </div>
+
+          <!-- Theme Toggle -->
+          <button id="themeToggle" class="theme-toggle" title="Alternar tema" aria-label="Alternar tema claro/escuro">
+            <i id="themeIcon" class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Theme + Menu Buttons -->
+        <div class="flex items-center gap-2 md:hidden">
+          <button id="themeToggleMobile" class="theme-toggle" title="Alternar tema" aria-label="Alternar tema claro/escuro">
+            <i id="themeIconMobile" class="fa-solid fa-moon"></i>
+          </button>
+          <button id="mobileMenuBtn" class="p-2 hover:text-primary-500 transition-colors duration-300" style="color:var(--text-primary)">
+            <i class="fa-solid fa-bars text-xl"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Role Sub-bar (visible on Home & About, hides after scrolling past About) -->
+    <div id="roleSubbar" class="hidden md:flex items-center justify-center gap-1.5 px-4 py-2 bg-dark-900/95 border-t border-dark-800 backdrop-blur-2xl transition-all duration-500 opacity-100 visible translate-y-0">
+      <span class="text-[10px] text-gray-600 mr-1 uppercase tracking-[0.15em] font-medium hidden lg:inline">Perfil:</span>
+      <button data-role="fullstack" class="role-pill-sub px-3 py-1 text-xs font-medium rounded-lg transition-all duration-300 bg-primary-600 text-white shadow-sm shadow-primary-500/20">Full Stack</button>
+      <button data-role="backend" class="role-pill-sub px-3 py-1 text-xs font-medium rounded-lg transition-all duration-300 text-gray-500 hover:text-gray-300 hover:bg-white/[0.03]">Backend</button>
+      <button data-role="frontend" class="role-pill-sub px-3 py-1 text-xs font-medium rounded-lg transition-all duration-300 text-gray-500 hover:text-gray-300 hover:bg-white/[0.03]">Frontend</button>
+      <button data-role="data" class="role-pill-sub px-3 py-1 text-xs font-medium rounded-lg transition-all duration-300 text-gray-500 hover:text-gray-300 hover:bg-white/[0.03]">Dados</button>
+      <button data-role="gamedev" class="role-pill-sub px-3 py-1 text-xs font-medium rounded-lg transition-all duration-300 text-gray-500 hover:text-gray-300 hover:bg-white/[0.03]">Games</button>
+      <button data-role="mobile" class="role-pill-sub px-3 py-1 text-xs font-medium rounded-lg transition-all duration-300 text-gray-500 hover:text-gray-300 hover:bg-white/[0.03]">Mobile</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="md:hidden fixed inset-0 bg-dark-950/98 backdrop-blur-2xl z-40 transform translate-x-full transition-transform duration-500">
+      <div class="flex flex-col items-center justify-center h-full gap-10 px-6">
+        <a href="#about" class="mobile-link text-xl text-gray-400 hover:text-white transition-colors">Sobre</a>
+        <a href="#skills" class="mobile-link text-xl text-gray-400 hover:text-white transition-colors">Skills</a>
+        <a href="#projects" class="mobile-link text-xl text-gray-400 hover:text-white transition-colors">Projetos</a>
+        <a href="#social" class="mobile-link text-xl text-gray-400 hover:text-white transition-colors">Conteúdo</a>
+        <a href="#contact" class="mobile-link text-xl text-gray-400 hover:text-white transition-colors">Contato</a>
+        <div class="flex flex-wrap justify-center gap-2 mt-2 max-w-xs">
+          <button data-role="fullstack" class="mobile-role px-4 py-2 rounded-lg text-sm bg-primary-600/20 text-primary-400 hover:bg-primary-600/30 transition-all">Full Stack</button>
+          <button data-role="backend" class="mobile-role px-4 py-2 rounded-lg text-sm text-gray-500 hover:text-gray-300 hover:bg-white/5 transition-all">Backend</button>
+          <button data-role="frontend" class="mobile-role px-4 py-2 rounded-lg text-sm text-gray-500 hover:text-gray-300 hover:bg-white/5 transition-all">Frontend</button>
+          <button data-role="data" class="mobile-role px-4 py-2 rounded-lg text-sm text-gray-500 hover:text-gray-300 hover:bg-white/5 transition-all">Dados</button>
+          <button data-role="gamedev" class="mobile-role px-4 py-2 rounded-lg text-sm text-gray-500 hover:text-gray-300 hover:bg-white/5 transition-all">Games</button>
+          <button data-role="mobile" class="mobile-role px-4 py-2 rounded-lg text-sm text-gray-500 hover:text-gray-300 hover:bg-white/5 transition-all">Mobile</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-950 via-dark-950/98 to-dark-900 z-[1]"></div>
+    <div id="hero3d" class="absolute inset-0 z-[1] opacity-60"></div>
+    
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      <!-- Title -->
+      <h1 class="text-xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-display text-white leading-tight mb-3 sm:mb-4">
+        <span class="text-base sm:text-lg md:text-2xl lg:text-3xl font-normal text-gray-500 block mb-1 sm:mb-1.5">Olá, eu sou</span>
+        Jarod da Silva Pereira
+      </h1>
+
+      <!-- Tagline (role-based) -->
+      <p id="roleTagline" class="text-sm sm:text-base md:text-lg text-gray-400 font-light mb-2 sm:mb-3 max-w-2xl mx-auto leading-relaxed px-2" style="transition: opacity 0.3s ease, transform 0.3s ease">
+        C# .NET, Node.js, React, Vue, Unity — faço de tudo um pouco e entrego.
+      </p>
+
+      <!-- Summary (role-based) -->          <p id="roleSummary" class="text-gray-500 max-w-xl mx-auto leading-relaxed mb-6 sm:mb-8 text-xs sm:text-sm md:text-base px-2" style="transition: opacity 0.3s ease, transform 0.3s ease">
+        Desenvolvedor Fullstack com 5 anos de experiência construindo aplicações completas.
+      </p>
+
+      <!-- Sub-bar spacing compensation -->
+      <div class="md:hidden block h-4"></div>
+
+      <!-- CTA -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 px-2">
+        <a href="#projects" class="w-full sm:w-auto px-5 sm:px-6 py-2.5 sm:py-3 bg-primary-600 hover:bg-primary-500 text-white font-medium rounded-xl transition-all duration-300 shadow-lg shadow-primary-500/20 hover:shadow-primary-500/30 text-xs sm:text-sm">
+          Ver Projetos
+        </a>
+        <a href="#contact" class="w-full sm:w-auto px-5 sm:px-6 py-2.5 sm:py-3 border border-dark-700 hover:border-primary-500/40 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300 text-xs sm:text-sm">
+          Entrar em Contato
+        </a>
+        <a href="#" id="downloadCV" class="w-full sm:w-auto px-5 sm:px-6 py-2.5 sm:py-3 border border-dark-700 hover:border-primary-500/40 text-gray-300 hover:text-white font-medium rounded-xl transition-all duration-300 flex items-center justify-center gap-2 text-xs sm:text-sm">
+          <i class="fa-regular fa-file-lines"></i>
+          Currículo
+        </a>
+      </div>
+
+      <!-- Stats -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 md:gap-12 mt-8 sm:mt-12 pt-6 sm:pt-10 border-t border-white/5 max-w-2xl mx-auto px-2">
+        <div class="text-center">
+          <div class="text-xl sm:text-2xl md:text-3xl font-bold text-primary-500 counter" data-stat="experience" data-target="5">0</div>
+          <div class="text-[10px] sm:text-xs text-gray-600 mt-1 uppercase tracking-wider">Anos</div>
+        </div>
+        <div class="text-center">
+          <div class="text-xl sm:text-2xl md:text-3xl font-bold text-primary-500 counter" data-stat="projects" data-target="45">0</div>
+          <div class="text-[10px] sm:text-xs text-gray-600 mt-1 uppercase tracking-wider">Projetos</div>
+        </div>
+        <div class="text-center">
+          <div class="text-xl sm:text-2xl md:text-3xl font-bold text-primary-500 counter" data-stat="technologies" data-target="35">0</div>
+          <div class="text-[10px] sm:text-xs text-gray-600 mt-1 uppercase tracking-wider">Tecnologias</div>
+        </div>
+        <div class="text-center">
+          <div class="text-xl sm:text-2xl md:text-3xl font-bold text-primary-500 counter" data-stat="certifications" data-target="7">0</div>
+          <div class="text-[10px] sm:text-xs text-gray-600 mt-1 uppercase tracking-wider">Certificações</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-6 sm:bottom-8 left-1/2 -translate-x-1/2 z-10">
+      <div class="w-4 sm:w-5 h-6 sm:h-8 border-2 border-dark-700 rounded-full flex justify-center">
+        <div class="w-1 h-2 bg-primary-500/60 rounded-full mt-2 animate-bounce"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section id="about" class="py-16 sm:py-20 md:py-32 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-900/50 via-dark-950 to-dark-900/50"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-12 md:mb-16 reveal">
+        <span class="text-gray-500 text-xs uppercase tracking-[0.2em] font-medium">Sobre Mim</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold font-display text-white mt-3">Conheça Minha <span class="text-primary-500">Jornada</span></h2>
+        <div class="w-12 sm:w-16 h-0.5 bg-primary-500/50 mx-auto mt-4 sm:mt-6"></div>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-5 sm:gap-6 lg:gap-12 items-start">
+        <!-- Avatar com borda pulsante vermelha -->
+        <div class="relative reveal flex justify-center lg:justify-end">
+          <div class="relative w-40 h-40 sm:w-48 sm:h-48 md:w-64 md:h-64">
+            <!-- Pulsing ring -->
+            <div class="absolute -inset-1.5 rounded-2xl border-2 border-primary-500/60 animate-pulse-ring"></div>
+            <!-- Second ring for depth -->
+            <div class="absolute -inset-0.5 rounded-2xl border border-primary-500/20"></div>
+            <!-- Image -->
+            <div class="w-full h-full rounded-2xl overflow-hidden shadow-xl shadow-black/20 border-2 border-dark-700">
+              <img src="/images/jarod-portrait.png" alt="Jarod da Silva Pereira" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="space-y-3 sm:space-y-4 reveal">
+          <p class="text-gray-300 text-sm sm:text-base md:text-lg leading-relaxed">
+            Me chamo <span class="text-primary-500 font-semibold">Jarod da Silva Pereira</span>, 25 anos. 
+            Sou <span class="text-white font-semibold">Desenvolvedor de Software Pleno</span> e 
+            <span class="text-white font-semibold">Game Developer</span>, fundador da 
+            <span class="text-primary-400">Scarlet Studio</span>. Cursando Análise e Desenvolvimento de Sistemas.
+          </p>
+          <p id="aboutTechText" class="text-gray-500 text-sm md:text-base leading-relaxed" style="transition: opacity 0.3s ease, transform 0.3s ease">
+            Trabalho com <span class="text-primary-400">C# .NET, Node.js, TypeScript</span> no backend e 
+            <span class="text-primary-400">React, Vue, Angular</span> no frontend. 
+            Bancos: MSSQL, CosmosDB, MongoDB, PostgreSQL. Cloud: AWS e Azure. 
+            Desenvolvo jogos com <span class="text-primary-400">Unity e C#</span> — já publiquei na Google Play e Itch.io.
+          </p>
+          <p class="text-gray-500 text-sm md:text-base leading-relaxed">
+            Produzo conteúdo tech no YouTube (@J64DGDEV) — tutoriais, algoritmos (LeetCode), 
+            arquitetura de sistemas e bastidores de projetos. 
+            Falo português, inglês, coreano e japonês.
+          </p>
+
+          <div class="grid grid-cols-2 gap-2 pt-2 sm:pt-3">
+            <div class="bg-white/5 rounded-xl p-2.5 sm:p-3">
+              <span class="text-gray-600 text-[10px] uppercase tracking-wider">Cargo</span>
+              <p class="text-white text-xs sm:text-sm font-medium mt-0.5">Dev Pleno & Game Dev</p>
+            </div>
+            <div class="bg-white/5 rounded-xl p-2.5 sm:p-3">
+              <span class="text-gray-600 text-[10px] uppercase tracking-wider">Fundador</span>
+              <p class="text-white text-xs sm:text-sm font-medium mt-0.5">Scarlet Studio</p>
+            </div>
+            <div class="bg-white/5 rounded-xl p-2.5 sm:p-3">
+              <span class="text-gray-600 text-[10px] uppercase tracking-wider">Faculdade</span>
+              <p class="text-white text-xs sm:text-sm font-medium mt-0.5">Análise de Sistemas</p>
+            </div>
+            <div class="bg-white/5 rounded-xl p-2.5 sm:p-3">
+              <span class="text-gray-600 text-[10px] uppercase tracking-wider">Idiomas</span>
+              <p class="text-white text-xs sm:text-sm font-medium mt-0.5">PT • EN • KO • JP</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SKILLS ====== -->
+  <section id="skills" class="py-16 sm:py-20 md:py-32 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-900 via-dark-950 to-dark-900"></div>
+    <div id="skills3d" class="absolute inset-0 z-[1] opacity-30"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-12 md:mb-16 reveal">
+        <span class="text-gray-500 text-xs uppercase tracking-[0.2em] font-medium">Habilidades</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold font-display text-white mt-3">Tecnologias que <span class="text-primary-500">Domino</span></h2>
+        <div class="w-12 sm:w-16 h-0.5 bg-primary-500/50 mx-auto mt-4 sm:mt-6"></div>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-1.5 sm:gap-2 mb-8 sm:mb-12 reveal" id="skillFilters">
+        <button data-category="all" class="skill-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 bg-primary-600/20 text-primary-400 border border-primary-500/20">Todas</button>
+        <button data-category="languages" class="skill-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Linguagens</button>
+        <button data-category="frontend" class="skill-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Frontend</button>
+        <button data-category="backend" class="skill-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Backend</button>
+        <button data-category="tools" class="skill-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Ferramentas</button>
+        <button data-category="mobile" class="skill-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Mobile</button>
+        <button data-category="data" class="skill-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Dados</button>
+      </div>
+
+      <div id="skillsGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-2 sm:gap-3">
+        <!-- Skills rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PROJECTS ====== -->
+  <section id="projects" class="py-16 sm:py-20 md:py-32 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-950 via-dark-900 to-dark-950"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-12 md:mb-16 reveal">
+        <span class="text-gray-500 text-xs uppercase tracking-[0.2em] font-medium">Portfólio</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold font-display text-white mt-3">Projetos <span class="text-primary-500">em Destaque</span></h2>
+        <div class="w-12 sm:w-16 h-0.5 bg-primary-500/50 mx-auto mt-4 sm:mt-6"></div>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-1.5 sm:gap-2 mb-8 sm:mb-12 reveal">
+        <button data-filter="all" class="project-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 bg-primary-600/20 text-primary-400 border border-primary-500/20">Todos</button>
+        <button data-filter="web" class="project-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Web</button>
+        <button data-filter="api" class="project-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">APIs</button>
+        <button data-filter="mobile" class="project-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Mobile</button>
+        <button data-filter="data" class="project-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Dados</button>
+        <button data-filter="game" class="project-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Games</button>
+        <button data-filter="automation" class="project-filter px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all duration-300 text-gray-500 hover:text-gray-300 border border-transparent hover:border-white/10">Automação</button>
+      </div>
+
+      <div id="projectsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <!-- Projects rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SOCIAL / CONTEÚDO ====== -->
+  <section id="social" class="py-16 sm:py-20 md:py-32 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-900 via-dark-950 to-dark-900"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-12 md:mb-16 reveal">
+        <span class="text-gray-500 text-xs uppercase tracking-[0.2em] font-medium">Conteúdo</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold font-display text-white mt-3">Acompanhe Minha <span class="text-primary-500">Tech Life</span></h2>
+        <div class="w-12 sm:w-16 h-0.5 bg-primary-500/50 mx-auto mt-4 sm:mt-6"></div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-4 sm:gap-6 lg:gap-8">
+        <!-- YouTube -->
+        <div class="bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 md:p-8 hover:border-red-500/20 transition-all duration-500 group reveal">
+          <div class="flex items-center gap-3 sm:gap-4 mb-3 sm:mb-4">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-red-600/10 rounded-xl flex items-center justify-center text-base sm:text-lg group-hover:scale-110 transition-transform duration-300">
+              <i class="fa-brands fa-youtube text-red-500"></i>
+            </div>
+            <div class="min-w-0">
+              <h3 class="text-base sm:text-lg font-bold text-white truncate">Canal no YouTube</h3>
+              <p class="text-gray-600 text-xs sm:text-sm">Tecnologia & Desenvolvimento</p>
+            </div>
+          </div>
+          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed mb-3 sm:mb-4">
+            Tutoriais, dicas de programação, análises de tecnologias e minha rotina como desenvolvedor.
+          </p>
+          <div class="flex items-center gap-3 sm:gap-4">
+            <a href="https://www.youtube.com/@J64DGDEV" target="_blank" class="px-4 py-2 sm:px-5 sm:py-2.5 bg-red-600 hover:bg-red-500 text-white text-xs sm:text-sm rounded-xl transition-all duration-300 flex items-center gap-2">
+              <i class="fa-brands fa-youtube"></i>
+              Inscreva-se
+            </a>
+            <span class="text-gray-600 text-xs sm:text-sm">+50 vídeos</span>
+          </div>
+          <div class="mt-3 sm:mt-4 rounded-xl overflow-hidden bg-dark-900 border border-white/10 aspect-video flex items-center justify-center">
+            <div class="text-center px-2">
+              <i class="fa-solid fa-play text-2xl sm:text-3xl text-red-500/50"></i>
+              <p class="text-[10px] sm:text-xs text-gray-600 mt-1 sm:mt-2">Ver canal no YouTube</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Instagram -->
+        <div class="bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 md:p-8 hover:border-pink-500/20 transition-all duration-500 group reveal">
+          <div class="flex items-center gap-3 sm:gap-4 mb-3 sm:mb-4">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-purple-600/10 via-pink-600/10 to-orange-600/10 rounded-xl flex items-center justify-center text-base sm:text-lg group-hover:scale-110 transition-transform duration-300">
+              <i class="fa-brands fa-instagram text-pink-500"></i>
+            </div>
+            <div class="min-w-0">
+              <h3 class="text-base sm:text-lg font-bold text-white truncate">Instagram</h3>
+              <p class="text-gray-600 text-xs sm:text-sm">@j64d_work</p>
+            </div>
+          </div>
+          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed mb-3 sm:mb-4">
+            Bastidores de projetos, code snippets, setups e tech life em formato direto.
+          </p>
+          <div class="flex items-center gap-3 sm:gap-4">
+            <a href="https://www.instagram.com/j64d_work/" target="_blank" class="px-4 py-2 sm:px-5 sm:py-2.5 bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-500 hover:to-pink-500 text-white text-xs sm:text-sm rounded-xl transition-all duration-300 flex items-center gap-2">
+              <i class="fa-brands fa-instagram"></i>
+              Seguir
+            </a>
+            <span class="text-gray-600 text-xs sm:text-sm">+200 posts</span>
+          </div>
+          <div class="mt-3 sm:mt-4 grid grid-cols-3 gap-1 sm:gap-1.5">
+            <div class="aspect-square bg-dark-900 border border-white/5 rounded-lg flex items-center justify-center text-xl sm:text-2xl">💻</div>
+            <div class="aspect-square bg-dark-900 border border-white/5 rounded-lg flex items-center justify-center text-xl sm:text-2xl">🚀</div>
+            <div class="aspect-square bg-dark-900 border border-white/5 rounded-lg flex items-center justify-center text-xl sm:text-2xl">⚡</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact" class="py-16 sm:py-20 md:py-32 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-900 to-dark-950"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 sm:mb-12 md:mb-16 reveal">
+        <span class="text-gray-500 text-xs uppercase tracking-[0.2em] font-medium">Contato</span>
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold font-display text-white mt-3">Vamos <span class="text-primary-500">Trabalhar Juntos</span>?</h2>
+        <div class="w-12 sm:w-16 h-0.5 bg-primary-500/50 mx-auto mt-4 sm:mt-6"></div>
+      </div>
+
+      <div class="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-16 max-w-5xl mx-auto">
+        <div class="space-y-4 sm:space-y-5 reveal">
+          <p class="text-gray-500 text-sm sm:text-base leading-relaxed">
+            Estou aberto a novas oportunidades, parcerias e desafios. Se você tem um projeto em mente, entre em contato!
+          </p>
+
+          <div class="space-y-2 sm:space-y-3">
+            <div class="flex items-center gap-3 sm:gap-4 p-3 sm:p-4 bg-white/[0.03] border border-white/10 rounded-xl hover:border-primary-500/20 transition-all duration-300">
+              <div class="w-8 h-8 sm:w-10 sm:h-10 bg-primary-600/10 rounded-lg flex items-center justify-center text-primary-500 text-sm sm:text-base flex-shrink-0">
+                <i class="fa-regular fa-envelope"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="text-gray-600 text-[10px] sm:text-xs uppercase tracking-wider">Email</p>
+                <p class="text-white text-xs sm:text-sm truncate">jarodsystem64@gmail.com</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 sm:gap-4 p-3 sm:p-4 bg-white/[0.03] border border-white/10 rounded-xl hover:border-primary-500/20 transition-all duration-300">
+              <div class="w-8 h-8 sm:w-10 sm:h-10 bg-primary-600/10 rounded-lg flex items-center justify-center text-primary-500 text-sm sm:text-base flex-shrink-0">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="text-gray-600 text-[10px] sm:text-xs uppercase tracking-wider">GitHub</p>
+                <p class="text-white text-xs sm:text-sm truncate">github.com/j64d</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3 sm:gap-4 p-3 sm:p-4 bg-white/[0.03] border border-white/10 rounded-xl hover:border-primary-500/20 transition-all duration-300">
+              <div class="w-8 h-8 sm:w-10 sm:h-10 bg-primary-600/10 rounded-lg flex items-center justify-center text-primary-500 text-sm sm:text-base flex-shrink-0">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="text-gray-600 text-[10px] sm:text-xs uppercase tracking-wider">LinkedIn</p>
+                <p class="text-white text-xs sm:text-sm truncate">linkedin.com/in/jarod-da-silva-pereira-633183209</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-2 sm:gap-3">
+            <a href="https://www.youtube.com/@J64DGDEV" target="_blank" class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-gray-500 hover:text-red-500 hover:border-red-500/30 transition-all duration-300"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.instagram.com/j64d_work/" target="_blank" class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-gray-500 hover:text-pink-500 hover:border-pink-500/30 transition-all duration-300"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/J64D" target="_blank" class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-gray-500 hover:text-white hover:border-white/30 transition-all duration-300"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/" target="_blank" class="w-10 h-10 bg-white/5 border border-white/10 rounded-lg flex items-center justify-center text-gray-500 hover:text-blue-500 hover:border-blue-500/30 transition-all duration-300"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <form id="contactForm" class="bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 md:p-8 space-y-3 sm:space-y-4">
+            <div class="grid sm:grid-cols-2 gap-3 sm:gap-4">
+              <div>
+                <label class="block text-xs sm:text-sm text-gray-500 mb-1">Nome</label>
+                <input type="text" name="name" placeholder="Seu nome" required class="w-full px-3 sm:px-4 py-2.5 sm:py-3 bg-dark-900 border border-white/10 rounded-xl text-white placeholder-gray-700 focus:outline-none focus:border-primary-500/40 transition-all duration-300 text-xs sm:text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs sm:text-sm text-gray-500 mb-1">Email</label>
+                <input type="email" name="email" placeholder="seu@email.com" required class="w-full px-3 sm:px-4 py-2.5 sm:py-3 bg-dark-900 border border-white/10 rounded-xl text-white placeholder-gray-700 focus:outline-none focus:border-primary-500/40 transition-all duration-300 text-xs sm:text-sm" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs sm:text-sm text-gray-500 mb-1">Assunto</label>
+              <input type="text" name="subject" placeholder="Assunto da mensagem" required class="w-full px-3 sm:px-4 py-2.5 sm:py-3 bg-dark-900 border border-white/10 rounded-xl text-white placeholder-gray-700 focus:outline-none focus:border-primary-500/40 transition-all duration-300 text-xs sm:text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs sm:text-sm text-gray-500 mb-1">Mensagem</label>
+              <textarea rows="3" name="message" placeholder="Sua mensagem..." required class="w-full px-3 sm:px-4 py-2.5 sm:py-3 bg-dark-900 border border-white/10 rounded-xl text-white placeholder-gray-700 focus:outline-none focus:border-primary-500/40 transition-all duration-300 text-xs sm:text-sm resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full px-5 py-3 sm:py-3.5 bg-primary-600 hover:bg-primary-500 text-white font-medium rounded-xl transition-all duration-300 text-xs sm:text-sm flex items-center justify-center gap-2">
+              <span>Enviar Mensagem</span>
+              <i class="fa-solid fa-paper-plane text-xs"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="border-t border-white/5 py-6 sm:py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="text-lg font-bold font-display">
+          <span class="text-primary-500">J</span>64D
+        </div>
+        <p class="text-gray-600 text-sm">
+          © 2026 Jarod da Silva Pereira
+        </p>
+        <div class="flex gap-3">
+          <a href="https://www.youtube.com/@J64DGDEV" target="_blank" class="text-gray-600 hover:text-red-500 transition-colors text-sm"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.instagram.com/j64d_work/" target="_blank" class="text-gray-600 hover:text-pink-500 transition-colors text-sm"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://github.com/J64D" target="_blank" class="text-gray-600 hover:text-white transition-colors text-sm"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/" target="_blank" class="text-gray-600 hover:text-blue-500 transition-colors text-sm"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  </div><!-- end mainContent -->
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="fixed bottom-6 right-6 w-10 h-10 bg-white/10 hover:bg-primary-600/80 text-white rounded-xl backdrop-blur-lg flex items-center justify-center opacity-0 invisible translate-y-4 transition-all duration-300 z-40 border border-white/10">
+    <i class="fa-solid fa-arrow-up text-sm"></i>
+  </button>
 
 </body>
 </html>
+
