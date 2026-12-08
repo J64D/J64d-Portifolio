@@ -32,3 +32,11 @@ O formulário de contato abre o aplicativo de e-mail padrão com os dados preenc
 - GitHub: [@J64D](https://github.com/J64D)
 - LinkedIn: [Jarod da Silva Pereira](https://www.linkedin.com/in/jarod-da-silva-pereira-633183209/)
 - Website: [scarletstudio.com.br](https://scarletstudio.com.br)
+
+## Imagens
+
+![Capa do projeto Aurenza ERP](%28root%29/assets/aurenza-erp-cover.png)
+
+![Capa do projeto SCloud Desk](%28root%29/assets/scloud-desk-cover.png)
+
+![Capa do projeto Sentinel Analytics](%28root%29/assets/sentinel-analytics-cover.png)
