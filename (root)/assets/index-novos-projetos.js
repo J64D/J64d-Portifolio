@@ -97,7 +97,7 @@
      'Na Scarlet Studio, desenvolvo produtos digitais, APIs e soluções para negócios, do backend à publicação.'],
     ['Fundador, Scarlet Studio', 'Desenvolvedor, Scarlet Studio'],
     ['Fundador da Scarlet Studio', 'Desenvolvedor na Scarlet Studio'],
-    ['fundador da Scarlet Studio', 'desenvolvedor na Scarlet Studio']
+    ['fundador da Scarlet Studio', 'desenvolvedor na Scarlet Studio'], ['fundador da', 'desenvolvedor na'], ['Fundador da', 'Desenvolvedor na'], ['FUNDADOR', 'DESENVOLVEDOR'], ['Fundador', 'Desenvolvedor'], ['fundador', 'desenvolvedor']
   ];
   function aplicar() {
     var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
