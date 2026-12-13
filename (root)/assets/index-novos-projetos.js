@@ -112,3 +112,27 @@
   }
   setInterval(aplicar, 800);
 })();
+
+/* Contadores: garante valor final quando a animação não dispara */
+(function () {
+  var valores = [
+    [/anos|experi/i, '5+'],
+    [/projetos/i, '45+'],
+    [/tecnologias/i, '35+'],
+    [/certifica/i, '8+']
+  ];
+  function corrigir() {
+    document.querySelectorAll('span,div,p,h2,h3,strong').forEach(function (el) {
+      if (el.children.length) return;
+      var texto = (el.textContent || '').trim();
+      if (!/^0\+?$/.test(texto)) return;
+      var contexto = '';
+      var pai = el.parentElement;
+      for (var i = 0; i < 3 && pai; i++) { contexto = pai.textContent || ''; pai = pai.parentElement; }
+      valores.forEach(function (par) {
+        if (par[0].test(contexto)) el.textContent = par[1];
+      });
+    });
+  }
+  setInterval(corrigir, 800);
+})();
