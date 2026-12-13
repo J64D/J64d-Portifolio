@@ -1,0 +1,59 @@
+// Atualização dez/2026: novos projetos em destaque + correção da API Preditiva.
+(function () {
+  var novos = [
+    {
+      titulo: 'Aru — The Dark Cat',
+      descricao: 'Bot oficial da Scarlet Studio para Discord: moderação, economia, RPG, companheiros, minijogos e música. 40 comandos slash, testes automatizados e CI verde, hospedado no Render.',
+      tags: ['Node.js', 'discord.js', 'Open Source', 'CI/CD'],
+      github: 'https://github.com/J64D/AruTheDarkCatBot',
+      demo: 'https://discord.com/oauth2/authorize?client_id=481494740370718731&permissions=1099783334998&integration_type=0&scope=bot+applications.commands',
+      demoLabel: 'Adicionar ao servidor'
+    },
+    {
+      titulo: 'WorktreeSpace',
+      descricao: 'Gestão de projetos com painel executivo e auditoria preditiva. CI/CD completo: validação a cada push e deploy automático no GitHub Pages.',
+      tags: ['JavaScript', 'Docker', 'PostgreSQL', 'CI/CD'],
+      github: 'https://github.com/J64D/worktreespace',
+      demo: 'https://j64d.github.io/worktreespace/',
+      demoLabel: 'Ver ao vivo'
+    }
+  ];
+
+  function card(p) {
+    var tags = p.tags.map(function (t) {
+      return '<span class="px-2 py-0.5 rounded-md bg-primary-600/10 text-primary-400 border border-primary-500/20 text-[10px] sm:text-xs">' + t + '</span>';
+    }).join('');
+    return '<article class="bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 hover:border-primary-500/30 transition-all duration-300 flex flex-col">' +
+      '<h3 class="text-base sm:text-lg font-bold text-white mb-2">' + p.titulo + '</h3>' +
+      '<p class="text-gray-500 text-xs sm:text-sm leading-relaxed mb-3 flex-1">' + p.descricao + '</p>' +
+      '<div class="flex flex-wrap gap-1.5 mb-4">' + tags + '</div>' +
+      '<div class="flex gap-3">' +
+      '<a href="' + p.github + '" target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm text-gray-300 hover:text-white transition-colors"><i class="fa-brands fa-github"></i> GitHub</a>' +
+      '<a href="' + p.demo + '" target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm text-primary-400 hover:text-primary-300 transition-colors">' + p.demoLabel + ' →</a>' +
+      '</div></article>';
+  }
+
+  function aplicar() {
+    var grid = document.getElementById('projectsGrid');
+    if (!grid || grid.dataset.novosProjetos) return false;
+    if (!grid.children.length) return false;
+    grid.dataset.novosProjetos = '1';
+    novos.forEach(function (p) { grid.insertAdjacentHTML('afterbegin', card(p)); });
+    // Corrige a descrição da API Preditiva (stack real: Node/TypeScript + Groq)
+    grid.querySelectorAll('article, div').forEach(function (el) {
+      if (el.textContent && el.textContent.indexOf('FastAPI') !== -1 && el.children.length < 12) {
+        el.innerHTML = el.innerHTML
+          .replace(/FastAPI/g, 'Node.js + TypeScript')
+          .replace(/Scikit-learn \+ TensorFlow/g, 'IA generativa (Groq)')
+          .replace(/machine learning/g, 'IA');
+      }
+    });
+    return true;
+  }
+
+  var tentativas = 0;
+  var timer = setInterval(function () {
+    tentativas += 1;
+    if (aplicar() || tentativas > 40) clearInterval(timer);
+  }, 500);
+})();
