@@ -89,3 +89,26 @@
   }
 })();
 
+
+// Posicionamento: desenvolvedor na Scarlet Studio (sem "Fundador" em destaque).
+(function () {
+  var trocas = [
+    ['Sou fundador da Scarlet Studio, onde lidero tecnicamente produtos digitais, APIs e soluções para negócios.',
+     'Na Scarlet Studio, desenvolvo produtos digitais, APIs e soluções para negócios, do backend à publicação.'],
+    ['Fundador, Scarlet Studio', 'Desenvolvedor, Scarlet Studio'],
+    ['Fundador da Scarlet Studio', 'Desenvolvedor na Scarlet Studio'],
+    ['fundador da Scarlet Studio', 'desenvolvedor na Scarlet Studio']
+  ];
+  function aplicar() {
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      var texto = node.nodeValue;
+      trocas.forEach(function (par) {
+        if (texto.indexOf(par[0]) !== -1) texto = texto.split(par[0]).join(par[1]);
+      });
+      if (texto !== node.nodeValue) node.nodeValue = texto;
+    }
+  }
+  setInterval(aplicar, 800);
+})();
