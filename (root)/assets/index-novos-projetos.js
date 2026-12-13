@@ -7,7 +7,8 @@
       tags: ['Node.js', 'discord.js', 'Open Source', 'CI/CD'],
       github: 'https://github.com/J64D/AruTheDarkCatBot',
       demo: 'https://discord.com/oauth2/authorize?client_id=481494740370718731&permissions=1099783334998&integration_type=0&scope=bot+applications.commands',
-      demoLabel: 'Adicionar ao servidor'
+      demoLabel: 'Adicionar ao servidor',
+      imagem: '/assets/aru-cover.jpg'
     },
     {
       titulo: 'WorktreeSpace',
@@ -15,7 +16,8 @@
       tags: ['JavaScript', 'Docker', 'PostgreSQL', 'CI/CD'],
       github: 'https://github.com/J64D/worktreespace',
       demo: 'https://j64d.github.io/worktreespace/',
-      demoLabel: 'Ver ao vivo'
+      demoLabel: 'Ver ao vivo',
+      imagem: '/assets/worktreespace-cover.jpg'
     }
   ];
 
@@ -24,6 +26,7 @@
       return '<span class="px-2 py-0.5 rounded-md bg-primary-600/10 text-primary-400 border border-primary-500/20 text-[10px] sm:text-xs">' + t + '</span>';
     }).join('');
     return '<article data-novo-projeto="1" class="bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 hover:border-primary-500/30 transition-all duration-300 flex flex-col">' +
+      (p.imagem ? '<img src="' + p.imagem + '" alt="' + p.titulo + '" class="w-full h-40 object-cover rounded-xl mb-3" loading="lazy">' : '') +
       '<h3 class="text-base sm:text-lg font-bold text-white mb-2">' + p.titulo + '</h3>' +
       '<p class="text-gray-500 text-xs sm:text-sm leading-relaxed mb-3 flex-1">' + p.descricao + '</p>' +
       '<div class="flex flex-wrap gap-1.5 mb-4">' + tags + '</div>' +
