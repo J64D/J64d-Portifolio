@@ -23,7 +23,7 @@
     var tags = p.tags.map(function (t) {
       return '<span class="px-2 py-0.5 rounded-md bg-primary-600/10 text-primary-400 border border-primary-500/20 text-[10px] sm:text-xs">' + t + '</span>';
     }).join('');
-    return '<article class="bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 hover:border-primary-500/30 transition-all duration-300 flex flex-col">' +
+    return '<article data-novo-projeto="1" class="bg-white/[0.03] border border-white/10 rounded-2xl p-4 sm:p-5 hover:border-primary-500/30 transition-all duration-300 flex flex-col">' +
       '<h3 class="text-base sm:text-lg font-bold text-white mb-2">' + p.titulo + '</h3>' +
       '<p class="text-gray-500 text-xs sm:text-sm leading-relaxed mb-3 flex-1">' + p.descricao + '</p>' +
       '<div class="flex flex-wrap gap-1.5 mb-4">' + tags + '</div>' +
@@ -35,9 +35,9 @@
 
   function aplicar() {
     var grid = document.getElementById('projectsGrid');
-    if (!grid || grid.dataset.novosProjetos) return false;
+    if (!grid) return false;
     if (!grid.children.length) return false;
-    grid.dataset.novosProjetos = '1';
+    if (grid.querySelector('[data-novo-projeto]')) return true;
     novos.forEach(function (p) { grid.insertAdjacentHTML('afterbegin', card(p)); });
     // Corrige a descrição da API Preditiva (stack real: Node/TypeScript + Groq)
     grid.querySelectorAll('article, div').forEach(function (el) {
@@ -54,7 +54,7 @@
   var tentativas = 0;
   var timer = setInterval(function () {
     tentativas += 1;
-    if (aplicar() || tentativas > 40) clearInterval(timer);
+    aplicar();
   }, 500);
 })();
 
@@ -78,7 +78,6 @@
   var timer = setInterval(function () {
     tentativas += 1;
     limpar();
-    if (tentativas > 40) clearInterval(timer);
   }, 500);
   // Reaplica quando o filtro/role re-renderiza a grade.
   var grid = document.getElementById('projectsGrid');
@@ -86,3 +85,4 @@
     new MutationObserver(function () { limpar(); }).observe(grid, { childList: true });
   }
 })();
+
