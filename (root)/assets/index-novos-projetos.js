@@ -57,3 +57,32 @@
     if (aplicar() || tentativas > 40) clearInterval(timer);
   }, 500);
 })();
+
+// Remove cards de projetos excluídos do GitHub (dez/2026).
+(function () {
+  var removidos = ['Automação WhatsApp Python', 'Snake Game'];
+  function limpar() {
+    var grid = document.getElementById('projectsGrid');
+    if (!grid || !grid.children.length) return false;
+    var achou = false;
+    Array.prototype.slice.call(grid.children).forEach(function (card) {
+      var titulo = card.querySelector('h3');
+      if (titulo && removidos.indexOf(titulo.textContent.trim()) !== -1) {
+        card.remove();
+        achou = true;
+      }
+    });
+    return achou;
+  }
+  var tentativas = 0;
+  var timer = setInterval(function () {
+    tentativas += 1;
+    limpar();
+    if (tentativas > 40) clearInterval(timer);
+  }, 500);
+  // Reaplica quando o filtro/role re-renderiza a grade.
+  var grid = document.getElementById('projectsGrid');
+  if (grid && window.MutationObserver) {
+    new MutationObserver(function () { limpar(); }).observe(grid, { childList: true });
+  }
+})();
