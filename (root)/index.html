@@ -51,6 +51,29 @@ html,body{overflow-x:hidden!important;background:#050203}
 @keyframes slideR{from{opacity:0;transform:translateX(90px)}to{opacity:1;transform:none}}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;padding-top:7.5rem}.hero-photo{justify-self:center;order:2}.nav-brand span{display:none}}
 @media(prefers-reduced-motion:reduce){.slide-l,.slide-r,.hero-photo img{animation:none}}
+</style><style id="polish-27dez">
+:root{--red:#f3122c;--ink:#f5eef0;--muted:#d8ccd0}
+body{letter-spacing:.01em}
+#home{min-height:100svh;display:flex;align-items:center}
+.hero-grid{gap:3.5rem;padding:10.5rem 2.5rem 5rem;max-width:1320px}
+.hero-kicker{color:#e6d7da;font-size:.8rem}
+.hero-name{letter-spacing:-.02em;line-height:.94;margin:1.4rem 0 1.6rem}
+.hero-bio{color:var(--muted);font-size:1.12rem;max-width:540px}
+.btn-red,.btn-outline{display:inline-flex;align-items:center;gap:.5rem;border-radius:14px}
+.btn-red:hover{box-shadow:0 18px 44px rgba(243,18,44,.45)}
+.btn-outline:hover{background:rgba(243,18,44,.08)}
+.btn-red:focus-visible,.btn-outline:focus-visible,.nav-link:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.tech-row span{transition:.3s}.tech-row span:hover{border-color:rgba(243,18,44,.6);transform:translateY(-2px);color:#fff}
+.hero-photo{width:min(620px,100%);align-self:end}
+.hero-photo:before{inset:6% -4% 0 10%;opacity:.85}
+.hero-photo img{-webkit-mask-image:linear-gradient(180deg,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,#000 88%,transparent 100%)}
+.hero-foot{margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.08)}
+section{scroll-margin-top:96px}
+#about,#skills,#projects,#social,#contact{border-top:1px solid rgba(255,255,255,.05)}
+.reveal{transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+::selection{background:var(--red);color:#fff}
+@media(max-width:900px){.hero-grid{gap:2rem;padding:8rem 1.4rem 3.5rem}.hero-name{font-size:clamp(2.9rem,13vw,4.2rem)}.hero-photo{width:min(440px,92vw)}.hero-ctas a{flex:1;justify-content:center;text-align:center}.hero-foot{justify-content:center;text-align:center}}
+@media(max-width:480px){.hero-kicker{letter-spacing:.22em;font-size:.7rem}.tech-row span{padding:.55rem .7rem;font-size:.85rem}}
 </style></head>
 <body class="bg-dark-950 text-white font-sans antialiased">
 
