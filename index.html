@@ -484,38 +484,38 @@
 
 
 <style id="motion-lateral-vetorial">
-html{scroll-behavior:smooth}body{overflow-x:hidden}
+html{scroll-behavior:smooth;overflow-x:hidden}body{overflow-x:hidden;max-width:100vw}
 @keyframes slideL{from{opacity:0;transform:translateX(-90px)}to{opacity:1;transform:none}}
 @keyframes slideR{from{opacity:0;transform:translateX(90px)}to{opacity:1;transform:none}}
 @keyframes drift{0%{transform:translateX(-6%)}50%{transform:translateX(6%)}100%{transform:translateX(-6%)}}
-@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
 @keyframes fotoGlow{0%,100%{box-shadow:0 0 0 2px rgba(220,38,38,.55),0 18px 50px rgba(220,38,38,.18)}50%{box-shadow:0 0 0 3px rgba(220,38,38,.9),0 18px 70px rgba(220,38,38,.35)}}
 #home h1{animation:slideL 1s cubic-bezier(.22,1,.36,1) both}
 #home #roleTagline{animation:slideR 1s .18s cubic-bezier(.22,1,.36,1) both}
 #home #roleSummary{animation:slideL 1s .36s cubic-bezier(.22,1,.36,1) both}
 #home .counter{animation:slideR .9s .5s cubic-bezier(.22,1,.36,1) both}
-.reveal{opacity:0;transition:opacity .9s ease,transform .95s cubic-bezier(.16,1,.3,1);will-change:transform,opacity}
-.reveal.from-left{transform:translateX(-110px) skewX(-2deg)}
-.reveal.from-right{transform:translateX(110px) skewX(2deg)}
-.reveal.inview{opacity:1;transform:none}
-#skillsGrid>*,#projectsGrid>*{opacity:0;transition:opacity .8s ease,transform .85s cubic-bezier(.16,1,.3,1),box-shadow .4s ease}
-#skillsGrid>*:nth-child(odd),#projectsGrid>*:nth-child(odd){transform:translateX(-80px)}
-#skillsGrid>*:nth-child(even),#projectsGrid>*:nth-child(even){transform:translateX(80px)}
-#skillsGrid>*.inview,#projectsGrid>*.inview{opacity:1;transform:none}
+.reveal{transition:opacity .9s ease,transform .95s cubic-bezier(.16,1,.3,1);will-change:transform,opacity}
+.reveal.pre{opacity:0}.reveal.pre.from-left{transform:translateX(-110px) skewX(-2deg)}
+.reveal.pre.from-right{transform:translateX(110px) skewX(2deg)}
+.reveal.inview{opacity:1!important;transform:none!important}
+#skillsGrid>*,#projectsGrid>*{transition:opacity .8s ease,transform .85s cubic-bezier(.16,1,.3,1),box-shadow .4s ease}
+#skillsGrid>*.pre,#projectsGrid>*.pre{opacity:0}#skillsGrid>*.pre:nth-child(odd),#projectsGrid>*.pre:nth-child(odd){transform:translateX(-80px)}
+#skillsGrid>*.pre:nth-child(even),#projectsGrid>*.pre:nth-child(even){transform:translateX(80px)}
+#skillsGrid>*.inview,#projectsGrid>*.inview{opacity:1!important;transform:none}
 #skillsGrid>*.inview:hover,#projectsGrid>*.inview:hover{transform:translateY(-8px) scale(1.025);box-shadow:0 20px 45px rgba(220,38,38,.22)}
 .tilt{transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease}
 img[data-nova-foto]{animation:fotoGlow 3.2s ease-in-out infinite;transition:transform .7s cubic-bezier(.22,1,.36,1)}
 img[data-nova-foto]:hover{transform:scale(1.06) rotate(-1deg)}
-.motion-lines{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.motion-lines{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .motion-lines svg{position:absolute;width:130%;left:-15%;height:120px;opacity:.55;animation:drift 14s ease-in-out infinite}
 .motion-lines path{fill:none;stroke:#dc2626;stroke-width:2;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.2s cubic-bezier(.22,1,.36,1)}
 .motion-lines.inview path{stroke-dashoffset:0}
-.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid rgba(220,38,38,.35);background:rgba(220,38,38,.06);padding:.65rem 0;position:relative;z-index:2}
-.marquee-track{display:inline-block;animation:marquee 26s linear infinite;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fca5a5;font-size:.8rem}
-.marquee:hover .marquee-track{animation-play-state:paused}
+
+
+
 .nav-link{position:relative}.nav-link::after{content:"";position:absolute;left:0;bottom:2px;width:0;height:2px;background:#dc2626;transition:width .4s cubic-bezier(.22,1,.36,1)}
 .nav-link:hover::after{width:100%}
-@media(max-width:640px){.reveal.from-left{transform:translateX(-45px)}.reveal.from-right{transform:translateX(45px)}#skillsGrid>*:nth-child(odd),#projectsGrid>*:nth-child(odd){transform:translateX(-35px)}#skillsGrid>*:nth-child(even),#projectsGrid>*:nth-child(even){transform:translateX(35px)}}
+@media(max-width:640px){.reveal.pre.from-left{transform:translateX(-45px)}.reveal.pre.from-right{transform:translateX(45px)}#skillsGrid>*.pre:nth-child(odd),#projectsGrid>*.pre:nth-child(odd){transform:translateX(-35px)}#skillsGrid>*.pre:nth-child(even),#projectsGrid>*.pre:nth-child(even){transform:translateX(35px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,#skillsGrid>*,#projectsGrid>*{opacity:1;transform:none}.motion-lines path{stroke-dashoffset:0}html{scroll-behavior:auto}}
 </style>
 <script>
@@ -527,17 +527,21 @@ document.querySelectorAll('section').forEach(function(s,i){
  if(getComputedStyle(s).position==='static')s.style.position='relative';
  s.appendChild(d);
 });
-var mar=document.createElement('div');mar.className='marquee';mar.setAttribute('aria-hidden','true');
-var txt='FULLSTACK ✦ NODE ✦ TYPESCRIPT ✦ REACT ✦ PYTHON ✦ C#/.NET ✦ AGENTES DE IA ✦ GAME DEV ✦ SCARLET STUDIO ✦ ';
-mar.innerHTML='<span class="marquee-track">'+txt+txt+'</span>';
-var home=document.getElementById('home');if(home&&home.parentNode)home.parentNode.insertBefore(mar,home.nextSibling);
-var els=document.querySelectorAll('.reveal,#skillsGrid>*,#projectsGrid>*,.motion-lines');
+var io=null;
+function prep(e,i){if(e.classList.contains('inview')||e.classList.contains('pre'))return;
+ if(reduced||!('IntersectionObserver' in window)){e.classList.add('inview');return}
+ e.classList.add('pre');e.style.transitionDelay=((i%5)*90)+'ms';
+ requestAnimationFrame(function(){requestAnimationFrame(function(){io.observe(e)})});}
 document.querySelectorAll('.reveal').forEach(function(e,i){e.classList.add(i%2?'from-right':'from-left')});
-if(reduced||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('inview')});return}
-var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target)}})},{threshold:.1,rootMargin:'0px 0px -30px 0px'});
-els.forEach(function(e,i){e.style.transitionDelay=((i%5)*90)+'ms';io.observe(e)});
-setTimeout(function(){els.forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add('inview')})},2600);
-if(matchMedia('(hover:hover)').matches){document.querySelectorAll('#projectsGrid>*,#skillsGrid>*').forEach(function(c){c.classList.add('tilt');c.addEventListener('mousemove',function(ev){var r=c.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-6px)'});c.addEventListener('mouseleave',function(){c.style.transform=''})})}
+if(!reduced&&('IntersectionObserver' in window)){
+ io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.remove('pre');en.target.classList.add('inview');io.unobserve(en.target)}})},{threshold:.05,rootMargin:'0px 0px -20px 0px'});
+}
+function scan(){document.querySelectorAll('.reveal,#skillsGrid>*,#projectsGrid>*,.motion-lines').forEach(prep)}
+scan();
+if('MutationObserver' in window){['skillsGrid','projectsGrid'].forEach(function(id){var g=document.getElementById(id);if(g)new MutationObserver(scan).observe(g,{childList:true})})}
+setTimeout(function(){document.querySelectorAll('.pre').forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight+200){e.classList.remove('pre');e.classList.add('inview')}})},1800);
+setTimeout(function(){document.querySelectorAll('.pre').forEach(function(e){e.classList.remove('pre');e.classList.add('inview')})},6000);
+if(matchMedia('(hover:hover)').matches){function bindTilt(){document.querySelectorAll('#projectsGrid>*,#skillsGrid>*').forEach(function(c){if(c.dataset.tilt)return;c.dataset.tilt=1;c.classList.add('tilt');c.addEventListener('mousemove',function(ev){var r=c.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width-.5,y=(ev.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-6px)'});c.addEventListener('mouseleave',function(){c.style.transform=''})})}bindTilt();setTimeout(bindTilt,1500);setTimeout(bindTilt,4000)}
 })();
 </script>
 </body>
